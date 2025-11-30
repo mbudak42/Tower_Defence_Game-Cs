@@ -1,0 +1,70 @@
+﻿<Window x:Class="Tower_Defance_Game.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Fantastik Kule Savunması" Height="600" Width="900" 
+        Closing="Window_Closing">
+
+    <Window.Resources>
+        <ImageBrush x:Key="YolDokusuFircasi"
+                    ImageSource="/assets/Yol_Dokusu.png"
+                    TileMode="Tile"        
+                    ViewportUnits="Absolute" 
+                    Viewport="0,0,50,50" />
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="4*" MinWidth="650"/>
+            <ColumnDefinition Width="*" MinWidth="200"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="#14141E" BorderBrush="DarkGray" BorderThickness="1">
+
+            <Grid>
+
+                <Image Source="/assets/Harita_Zemini.png" 
+                       Stretch="Fill" 
+                       Panel.ZIndex="0"/>
+
+                <Canvas x:Name="OyunAlaniCanvas" 
+                        Background="Transparent" 
+                        HorizontalAlignment="Stretch" 
+                        VerticalAlignment="Stretch" 
+                        MouseLeftButtonDown="OyunAlaniCanvas_MouseLeftButtonDown"
+                        Panel.ZIndex="1">
+                </Canvas>
+
+            </Grid>
+        </Border>
+
+        <StackPanel Grid.Column="1" Background="#333" Margin="5">
+            <Label x:Name="lblSayac" Content="⏱️ Sayaç: 0s" 
+                   FontSize="14" FontWeight="Bold" Foreground="White" 
+                   Background="#444" Padding="10" Margin="0,0,0,10"
+                   HorizontalContentAlignment="Center"/>
+
+            <Label x:Name="lblBilgi" Content="Altın: 200&#x0a;Kale Canı: 100%&#x0a;Dalga: 0" 
+                   FontSize="12" FontWeight="Bold" Foreground="White" Margin="5"/>
+
+            <Separator Background="#555" Margin="0,5"/>
+
+            <Button Content="Taret Kulesi (50 Altın)" Margin="5,5,5,0" Tag="Taret" Click="KuleSec_Click"/>
+            <Button Content="Dondurma Kulesi (70 Altın)" Margin="5,5,5,0" Tag="Dondurma" Click="KuleSec_Click"/>
+            <Button Content="Şahi Kulesi (75 Altın)" Margin="5,5,5,10" Tag="Sahi" Click="KuleSec_Click"/>
+
+            <Button x:Name="btnDalga" Content="Dalgayı Başlat" Margin="5,0,5,10" Click="BtnDalga_Click" 
+                    Background="Green" FontWeight="Bold" Foreground="White"/>
+
+            <Label Content="📜 Savaş Günlüğü" FontSize="11" FontWeight="Bold" 
+                   Background="#555" Padding="5" Foreground="White"/>
+
+            <ScrollViewer VerticalScrollBarVisibility="Auto" Height="200">
+                <Label x:Name="lblGunluk" Content="Oyun henüz başlamadı..." 
+                       FontFamily="Courier New" FontSize="9" Foreground="#0f0" 
+                       Background="#222" Padding="10" 
+                       VerticalContentAlignment="Top" HorizontalContentAlignment="Left" 
+                       />
+            </ScrollViewer>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,15 @@
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\bin\Debug\Tower_Defance_Game.exe.config
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\bin\Debug\Tower_Defance_Game.exe
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\bin\Debug\Tower_Defance_Game.pdb
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.csproj.AssemblyReference.cache
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\MainWindow.baml
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\MainWindow.g.cs
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\App.g.cs
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game_MarkupCompile.cache
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.g.resources
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.Properties.Resources.resources
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.csproj.GenerateResource.cache
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.csproj.CoreCompileInputs.cache
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.exe
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.pdb
+C:\Users\Yahya BUDAK\Desktop\VS\Tower_Defance_Game\Tower_Defance_Game\obj\Debug\Tower_Defance_Game.exe.config
